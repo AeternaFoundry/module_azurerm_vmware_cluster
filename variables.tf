@@ -48,7 +48,7 @@ EOT
         contains(["av20", "av36", "av36t", "av36p", "av36pt", "av48", "av48t", "av52", "av52t", "av64"], v.sku_name)
       )
     ])
-    error_message = "must be one of: av20, av36, av36t, av36p, av36pt, av48, av48t, av52, av52t, av64"
+    error_message = "must be one of: \"av20\", \"av36\", \"av36t\", \"av36p\", \"av36pt\", \"av48\", \"av48t\", \"av52\", \"av52t\", \"av64\""
   }
   # Note: 2 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
